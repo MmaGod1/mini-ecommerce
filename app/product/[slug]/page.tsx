@@ -210,7 +210,7 @@ export default function ProductDetailPage() {
 
         {!SALES_LIVE && (
           <div className="mt-4 bg-gold-50 border border-gold-300 rounded-lg px-4 py-3 text-sm text-gold-700 font-semibold text-center">
-            Sales open Sept 29, check back soon!
+            Sales open Dec 1, check back soon!
           </div>
         )}
         
